@@ -1,0 +1,13 @@
+{
+    "role": {
+        "name": "BTP_DB_EMPLOYEE::read",
+        "object_privileges": [
+            {
+                "name": "BTP_V.V_EMPLOYESS",
+                "type": "TABLE",
+                "privileges": ["SELECT"]
+
+            }
+        ]
+    }
+}
